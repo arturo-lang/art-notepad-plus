@@ -1,36 +1,64 @@
 <NotepadPlus>
-    <UserLang name="Arturo" ext="art">
+    <UserLang name="Arturo" ext="art" udlVersion="2.1">
         <Settings>
-            <Global caseIgnored="no" />
-            <TreatAsSymbol comment="no" commentLine="yes" />
-            <Prefix words1="no" words2="no" words3="no" words4="no" />
+            <Global caseIgnored="no" allowFoldOfComments="no" foldCompact="no" forcePureLC="0" decimalSeparator="0" />
+            <Prefix Keywords1="no" Keywords2="no" Keywords3="no" Keywords4="yes" Keywords5="yes" Keywords6="yes" Keywords7="yes" Keywords8="no" />
         </Settings>
         <KeywordLists>
-            <Keywords name="Delimiters">{&quot;0}&quot;0</Keywords>
-            <Keywords name="Folder+">[</Keywords>
-            <Keywords name="Folder-">]</Keywords>
-            <Keywords name="Operators">^ * : + ++ - -- -&gt; &lt;- &lt; =&lt; =&gt; = &gt; &gt;= &lt;= / '</Keywords>
-            <Keywords name="Comment">1 2 0;</Keywords>
-            <Keywords name="Words1">abs acos acosh acsec acsech actan actanh add after all and and angle any append arg args arity array as ascii asec asech asin asinh atan atan2 atanh attr attr attribute attributeLabel attrs average before benchmark binary blend block break builtins1 builtins2 call capitalize case ceil char chop clear close color combine conj contains continue copy cos cosh csec csech ctan ctanh cursor darken database date dec decode define delete desaturate deviation dictionary dictionary difference digest digits div do download drop dup else empty empty encode ensure env epsilon equal escape even every execute exists exit exp extend extract factors false false fdiv filter first flatten floating floor fold from function function gamma gcd get goto greater greaterOrEqual hash help hypot if if in inc indent index infinity info inline input insert inspect integer intersection invert is join key keys kurtosis label last leap less lessOrEqual let levenshtein lighten list literal ln log logical loop lower lower mail map match max maybe median min mod module mul nand nand neg negative new nor nor normalize not not notEqual now null null numeric odd open or or outdent pad panic path path pathLabel pause permissions permutate pi pop positive pow powerset powmod prefix prefix prime print prints product query random range read relative remove rename render repeat replace request return reverse round sample saturate script sec sech select serve set set shl shr shuffle sin sinh size skewness slice some sort sorted split sqrt squeeze stack standalone string strip sub subset suffix suffix sum superset switch symbol symbols symlink sys take tan tanh terminal to true true truncate try try type type union unique unless unless until unzip upper upper values var variance webview when while whitespace with word wordwrap write xnor xnor xor xor zero zip</Keywords>
-            <Keywords name="Words2">all? and? any? ascii? attr? attribute? attributeLabel? binary? block? char? contains? database? date? dictionary? empty? equal? even? every? exists? false? floating? function? greater? greaterOrEqual? if? in? inline? integer? is? key? label? leap? less? lessOrEqual? literal? logical? lower? nand? negative? nor? not? notEqual? null? numeric? odd? or? path? pathLabel? positive? prefix? prime? set? some? sorted? standalone? string? subset? suffix? superset? symbol? true? try? type? unless? upper? when? whitespace? word? xnor? xor? zero?</Keywords>
-            <Keywords name="Words3"></Keywords>
-            <Keywords name="Words4"></Keywords>
+            <Keywords name="Comments">00; 00#! 01 02((EOL)) 03 04</Keywords>
+            <Keywords name="Numbers, prefix1">0x</Keywords>
+            <Keywords name="Numbers, prefix2">0b 0o</Keywords>
+            <Keywords name="Numbers, extras1">a b c d e f A B C D E F</Keywords>
+            <Keywords name="Numbers, extras2"></Keywords>
+            <Keywords name="Numbers, suffix1"></Keywords>
+            <Keywords name="Numbers, suffix2"></Keywords>
+            <Keywords name="Numbers, range"></Keywords>
+            <Keywords name="Operators1">( )</Keywords>
+            <Keywords name="Operators2">&lt;= =&gt; &lt;=&gt; &lt;&lt;= =&gt;&gt; &lt;&lt;=&gt;&gt; &lt;- -&gt; &lt;-&gt; &lt;&lt;- -&gt;&gt; &lt;&lt;-&gt;&gt; -&lt; &gt;- &gt;-&lt; -&lt;&lt; &gt;&gt;- &gt;&gt;-&lt;&lt; &lt;&lt; &gt;&gt; &lt;&lt;&lt; &gt;&gt;&gt; &lt;-- --&gt; &lt;--&gt; &lt;== ==&gt; &lt;==&gt; &lt;~ ~&gt; &lt;~&gt; |&gt; &lt;| &lt;|&gt; =&lt; &gt;= &lt;&gt; &lt;: -: &gt;: ~ _ ! !! ? ?? @ # ## ### #### ##### ###### $ % ^ &amp; * ** - -- = == =~ + ++ &lt; &gt; / /% // \ \\ /\ \/ | |- |= .. ... ./ : :: := || ø ∅ ∞ ∑ ∏ ∩ ∪ ⊂ ⊃ ⊆ ⊇ ∈ ∉ ∧ ∨ ⊻ ⊼ ¬</Keywords>
+            <Keywords name="Folders in code1, open">[</Keywords>
+            <Keywords name="Folders in code1, middle"></Keywords>
+            <Keywords name="Folders in code1, close">]</Keywords>
+            <Keywords name="Folders in code2, open"></Keywords>
+            <Keywords name="Folders in code2, middle"></Keywords>
+            <Keywords name="Folders in code2, close"></Keywords>
+            <Keywords name="Folders in comment, open"></Keywords>
+            <Keywords name="Folders in comment, middle"></Keywords>
+            <Keywords name="Folders in comment, close"></Keywords>
+            <Keywords name="Keywords1">abs absolute accept acos acosh acsec acsech actan actanh add after alert alias allocate alphabet and angle append arg args arity arrange array asec asech asin asinh atan atan2 atanh attr attrs average before benchmark blend break browse call callback cancel capitalize case cd ceil channel chop chunk clamp clear clip cluster coalesce collect color combine compare compress config conj connect constructor continue convert copy cos cosh couple crc csec csech ctan ctanh cursor darken dec decode decompress decouple decrypt define delete denominator desaturate deviation dialog dictionary difference digest digits discard disconnect div divmod do download drop dup emit empty encode encrypt ensure enumerate env escape eval event execute exit exp export express extend extract factorial factors fdiv filter first flatten floor fold foreign function gamma gather gcd get goto grayscale hash hypot if import in inc indent index info input insert inspect intersection invert is jaro join keys kurtosis last lcm let levenshtein lighten list listen ln log loop lower mail map match max maximum median method methods min minimum mod module move mul nand neg new nor normalize not now numerator off on or outdent pad palette panic parse path pause permissions permutate plug pop popup pow powerset powmod prepend print prints process product property query random range read receive reciprocal relative release remove rename render repeat replace request return reverse rotate round sample saturate scalar script sec sech select send serve set shl shr shuffle sign sin sinh size skewness slice sort sortable specify spin split sqrt squeeze stack store strip sub sum switch symbols symlink sys take tally tan tanh terminal terminate throw timestamp to transaction translate truncate try type unclip unescape union unique units unless unplug unset unstack until unzip upper using values var variance volume wait webview when while with wordwrap write xnor xor zip</Keywords>
+            <Keywords name="Keywords2">absolute? acceleration? action? all? and? angle? angularVelocity? any? area? areaDensity? ascii? attr? attribute? attributeLabel? between? binary? block? bytecode? capacitance? char? charge? color? complex? conductance? conforms? contains? currency? current? currentDensity? database? dataTransferRate? date? defined? density? dictionary? directory? disjoint? elastance? electricField? electricityPrice? empty? energy? entropy? equal? error? errorKind? even? every? exists? failed? false? file? finished? floating? force? frequency? friday? function? future? greater? greaterOrEqual? heatFlux? hidden? illuminance? in? inductance? infinite? information? inline? integer? intersect? is? jerk? key? kinematicViscosity? label? leap? length? less? lessOrEqual? literal? logical? lower? luminosity? luminousFlux? magneticFieldStrength? magneticFlux? magneticFluxDensity? mass? massFlowRate? match? method? molarConcentration? moleFlowRate? momentofInertia? momentum? monday? nand? negative? nor? not? notEqual? null? numeric? object? odd? one? or? past? path? pathLabel? pathLiteral? permeability? permittivity? pointer? positive? potential? power? prefix? pressure? prime? quantity? radiation? radiationExposure? range? rational? regex? resistance? resistivity? salary? same? saturday? send? set? snap? socket? solidAngle? some? sorted? specificVolume? speed? standalone? store? string? subset? substance? suffix? sunday? superset? superuser? surfaceTension? symbol? symbolLiteral? symlink? temperature? thermalConductivity? thermalInsulance? throws? thursday? time? today? true? tuesday? type? unit? unitless? upper? version? viscosity? volume? volumetricFlow? waveNumber? wednesday? whitespace? word? xnor? xor? zero?</Keywords>
+            <Keywords name="Keywords3">alphaParticleMass angstromStar any arithmeticError assertionError atomicMass avogadroConstant bohrRadius boltzmannConstant classicalElectronRadius conductanceQuantum conversionError databaseError deuteronMass electronCharge electronMass electronMassEnergy epsilon false gravitationalConstant hartreeEnergy helionMass impedanceOfVacuum indexError infinite inverseConductanceQuantum josephsonConstant libraryError magneticFluxQuantum maybe molarGasConstant muonMass nameError networkError neutronMass null packageError parseError pi planckConstant planckLength planckMass planckTemperature planckTime protonMass protonMassEnergy reducedPlanckConstant runtimeError rydbergConstant speedOfLight standardGasVolume standardPressure standardTemperature syntaxError systemError tau tauMass thomsonCrossSection tritonMass true typeError uiError vacuumPermeability vacuumPermittivity valueError vmError vonKlitzingConstant window</Keywords>
+            <Keywords name="Keywords4">:</Keywords>
+            <Keywords name="Keywords5">&apos;</Keywords>
+            <Keywords name="Keywords6">.</Keywords>
+            <Keywords name="Keywords7"># `</Keywords>
+            <Keywords name="Keywords8"></Keywords>
+            <Keywords name="Delimiters">00«« 01 02»» 03« 04 05((EOL)) 06&quot; 07\ 08&quot; 08((EOL)) 09{: 10 11:} 12{/ 13 14/} 14/i} 14/m} 14/s} 14/im} 14/is} 14/ms} 14/ims} 15{ 16 17} 18 19 20 21 22 23</Keywords>
         </KeywordLists>
         <Styles>
-            <WordsStyle name="DEFAULT" styleID="11" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="FOLDEROPEN" styleID="12" fgColor="FF0000" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="FOLDERCLOSE" styleID="13" fgColor="FF0000" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="KEYWORD1" styleID="5" fgColor="0000B6" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="KEYWORD2" styleID="6" fgColor="A000FF" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="KEYWORD3" styleID="7" fgColor="008000" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="KEYWORD4" styleID="8" fgColor="A000B6" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="A0A0A0" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="C0C0C0" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="NUMBER" styleID="4" fgColor="B20000" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="OPERATOR" styleID="10" fgColor="0000FF" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="DELIMINER1" styleID="14" fgColor="F08000" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="DELIMINER2" styleID="15" fgColor="F08000" bgColor="FFFFFF" fontName="" fontStyle="0" />
-            <WordsStyle name="DELIMINER3" styleID="16" fgColor="000000" bgColor="FFFFFF" fontName="" fontStyle="0" />
+            <WordsStyle name="DEFAULT" fgColor="000000" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="COMMENTS" fgColor="8C8C8C" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="LINE COMMENTS" fgColor="8C8C8C" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="2" nesting="0" />
+            <WordsStyle name="NUMBERS" fgColor="B5530A" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS1" fgColor="0050C8" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS2" fgColor="0050C8" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS3" fgColor="A0148C" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS4" fgColor="008080" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS5" fgColor="8250DC" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS6" fgColor="6E6E00" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS7" fgColor="B5530A" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS8" fgColor="000000" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="OPERATORS" fgColor="C83232" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN CODE1" fgColor="000000" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN CODE2" fgColor="000000" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN COMMENT" fgColor="000000" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS1" fgColor="2E8B2E" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS2" fgColor="2E8B2E" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS3" fgColor="2E8B2E" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS4" fgColor="2E8B2E" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS5" fgColor="C8641E" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS6" fgColor="2E8B2E" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS7" fgColor="000000" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS8" fgColor="000000" bgColor="FFFFFF" colorStyle="1" fontName="" fontStyle="0" nesting="0" />
         </Styles>
     </UserLang>
 </NotepadPlus>
